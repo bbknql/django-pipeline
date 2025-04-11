@@ -13,3 +13,4 @@ pip install -r requirements.txt
 ```
 python main.py
 ```
+# Patch 1759779130 - Fixes memory leak in background process
