@@ -13,3 +13,9 @@ pip install -r requirements.txt
 ```
 python main.py
 ```
+
+## Changes - 2025-10-07
+
+- Refactors legacy code for better maintainability
+- Minor bug fixes and improvements
+- Updated dependencies
